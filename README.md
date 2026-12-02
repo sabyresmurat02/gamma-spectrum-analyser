@@ -1,5 +1,7 @@
 # Gamma-Spectrum Analyser
 
+**Live version:** https://sabyresmurat02.github.io/gamma-spectrum-analyser/
+
 A browser tool for building and analysing gamma-ray spectra from raw detector data. Open `index.html` in any modern browser. Nothing to install, and the data never leaves your computer.
 
 We built it at the NPAA Research School 2026 (Nuclear Physics, Astrophysics and Advanced Technologies) at Nazarbayev University. Turning one measurement into a spectrum used to take us about 30 minutes of copying numbers into spreadsheets. With the program it takes 1-2 minutes.
